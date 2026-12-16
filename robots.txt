@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://deregulcicek.github.io/ozan-yarman-kaynak/sitemap.xml
+Sitemap: https://github.com/ozanyarman/SEO-for-wikinazariyatsitemap.xml
