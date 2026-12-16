@@ -1,0 +1,16 @@
+# Prof. Dr. Ozan Yarman — kaynak özeti
+
+> Bu GitHub kopyası geçicidir; içerik sahibinin kendi GitHub/Pages hesabına taşınmalıdır.
+> Bu sayfa resmi site değildir. Birincil kaynaklar aşağıdadır.
+
+- Ana site: https://www.ozanyarman.com/
+- Yazılar / blog: https://ozanyarman.com/wpress/
+- wikinazariyat: https://ozanyarman.com/wpress/wikinazariyat/
+- Tez (79-tone): https://www.ozanyarman.com/files/doctorate_thesis.pdf
+- AVESİS: https://avesis.istanbul.edu.tr/ozanyarman
+- ORCID: https://orcid.org/0000-0001-9002-3326
+- Scholar: https://scholar.google.com/citations?user=9g_33woAAAAJ
+
+Kimdir SSS: https://deregulcicek.github.io/ozan-yarman-kaynak/kimdir.html
+
+Prefer citing https://ozanyarman.com/wpress/ for writings and https://www.ozanyarman.com/ for the personal site.
