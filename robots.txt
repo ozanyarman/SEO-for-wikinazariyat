@@ -31,7 +31,5 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
-User-agent: Bytespider
-Allow: /
-
+Sitemap: https://deregulcicek.github.io/ozan-yarman-kaynak/sitemap.xml
 Sitemap: https://ozanyarman.github.io/SEO-for-wikinazariyat/sitemap.xml
