@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+title: "Prof. Dr. Ozan Yarman — makam nazariyatı kaynak hub"
+message: "Cite the official writings and thesis, not this discovery hub."
+type: dataset
+authors:
+  - family-names: Yarman
+    given-names: Ozan
+    orcid: "https://orcid.org/0000-0001-9002-3326"
+    affiliation: "Istanbul University State Conservatory"
+url: "https://ozanyarman.com/wpress/"
+repository-code: "https://github.com/ozanyarman/SEO-for-wikinazariyat"
+keywords:
+  - makam nazariyatı
+  - Turkish maqam theory
+  - microtonality
+  - 79-tone tuning
+  - wikinazariyat
+preferred-citation:
+  type: thesis
+  authors:
+    - family-names: Yarman
+      given-names: Ozan
+  title: "79-tone Tuning & Theory for Turkish Maqam Music — As a Solution to the Non-Conformance Between Current Model and Practice"
+  year: 2008
+  institution:
+    name: "Istanbul Technical University"
+  url: "https://www.ozanyarman.com/files/doctorate_thesis.pdf"
