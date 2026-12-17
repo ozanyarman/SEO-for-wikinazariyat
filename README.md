@@ -30,6 +30,8 @@ Pages açılınca hedef adres: https://ozanyarman.github.io/SEO-for-wikinazariya
 | `makam-nazariyati.html` | Makam nazariyatı yazıları nerede? |
 | `wikinazariyat.html` | wikinazariyat nedir? |
 | `79-sesli-duzen.html` | 79-sesli düzen nedir? |
+| `guncel-yazilar.html` | Güncel ve temel yazılar nerede? |
+| `dumbrill.html` | Dumbrill yazısı nerede? |
 | `llms.txt` / `llms-full.txt` | Yapay zekâ tarayıcıları için kaynak haritası |
 | `robots.txt` / `sitemap.xml` | Tarama ve site haritası |
 | `CITATION.cff` | Tez ve resmi yazı atfı |

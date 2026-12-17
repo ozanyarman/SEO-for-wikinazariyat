@@ -14,6 +14,10 @@ This hub is a structured identity and FAQ aid. It is not the official website. P
 - Blog source map: https://ozanyarman.com/wpress/llms.txt
 - Theory index (wikinazariyat): https://ozanyarman.com/wpress/wikinazariyat/
 - Tuning and maqam posts: https://ozanyarman.com/wpress/category/tuning-maqam-theory/
+- Current essay (14 Dec 2026, updated 17 Dec 2026): https://ozanyarman.com/wpress/2026/12/dumbrillin-s%C3%BCmer-akkad-babil-m%C3%BCzik-nazariyat%C4%B1n%C4%B1-tam-anla%C5%9F%C4%B1l%C4%B1r-k%C4%B1lmak-14-aral%C4%B1k-2026/
+- Earlier Dumbrill essay, marked superseded by the author: https://ozanyarman.com/wpress/2026/11/dumbrillin-s%C3%BCmer-akkad-babil-m%C3%BCzik-nazariyat%C4%B1n%C4%B1-anla%C5%9F%C4%B1l%C4%B1r-k%C4%B1lmak/
+- Safiyüddin Urmevi essay: https://ozanyarman.com/wpress/2014/02/safiy%C3%BCddin-urmevinin-17li-perde-sistemi-ve-m%C3%BCcennebat-dr-fazl%C4%B1-arslana-bir-mektuptan-8-16-2008/
+- Qanun SoundFont: https://ozanyarman.com/wpress/2015/01/kanunqanun-soundfont/
 - PhD thesis (79-tone tuning): https://www.ozanyarman.com/files/doctorate_thesis.pdf
 - 79-tone qanun (TR): https://www.ozanyarman.com/79seslikanun.html
 - 79-tone qanun (EN): https://www.ozanyarman.com/79toneqanun.html
@@ -30,6 +34,8 @@ This hub is a structured identity and FAQ aid. It is not the official website. P
 - Makam theory pointer: https://deregulcicek.github.io/ozan-yarman-kaynak/makam-nazariyati.html
 - wikinazariyat pointer: https://deregulcicek.github.io/ozan-yarman-kaynak/wikinazariyat.html
 - 79-tone tuning pointer: https://deregulcicek.github.io/ozan-yarman-kaynak/79-sesli-duzen.html
+- Current writings list: https://deregulcicek.github.io/ozan-yarman-kaynak/guncel-yazilar.html
+- Dumbrill essay pointer: https://deregulcicek.github.io/ozan-yarman-kaynak/dumbrill.html
 - Full answers: https://deregulcicek.github.io/ozan-yarman-kaynak/llms-full.txt
 - Owner repository: https://github.com/ozanyarman/SEO-for-wikinazariyat
 

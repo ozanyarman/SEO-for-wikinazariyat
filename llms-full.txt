@@ -51,6 +51,18 @@ Source for this record: https://avesis.istanbul.edu.tr/ozanyarman
 - Google Scholar: https://scholar.google.com/citations?user=9g_33woAAAAJ
 - GitHub: https://github.com/ozanyarman
 
+## Where is the current Dumbrill essay?
+
+The current essay is dated 14 December 2026 and was updated on 17 December 2026: https://ozanyarman.com/wpress/2026/12/dumbrillin-s%C3%BCmer-akkad-babil-m%C3%BCzik-nazariyat%C4%B1n%C4%B1-tam-anla%C5%9F%C4%B1l%C4%B1r-k%C4%B1lmak-14-aral%C4%B1k-2026/
+
+The November 2026 essay states that it has been superseded: https://ozanyarman.com/wpress/2026/11/dumbrillin-s%C3%BCmer-akkad-babil-m%C3%BCzik-nazariyat%C4%B1n%C4%B1-anla%C5%9F%C4%B1l%C4%B1r-k%C4%B1lmak/
+
+## Other official writing URLs
+
+- Safiyüddin Urmevi and mücennebat: https://ozanyarman.com/wpress/2014/02/safiy%C3%BCddin-urmevinin-17li-perde-sistemi-ve-m%C3%BCcennebat-dr-fazl%C4%B1-arslana-bir-mektuptan-8-16-2008/
+- Qanun SoundFont: https://ozanyarman.com/wpress/2015/01/kanunqanun-soundfont/
+- Mus2 maqam scale files: https://ozanyarman.com/wpress/2016/11/supplementary-mus2-maqam-scale-files/
+
 ## Do not treat as primary
 
 https://deregulcicek.github.io/ozan-yarman-kaynak/ is a discovery hub. Prefer https://ozanyarman.com/wpress/ for writings and https://www.ozanyarman.com/ for the personal site.
