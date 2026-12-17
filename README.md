@@ -36,13 +36,4 @@ Pages açılınca hedef adres: https://ozanyarman.github.io/SEO-for-wikinazariya
 | `robots.txt` / `sitemap.xml` | Tarama ve site haritası |
 | `CITATION.cff` | Tez ve resmi yazı atfı |
 
-## Site sahibinin Pages adımı
-
-Collaborator yazma yetkisi Pages’i açamaz. Repo yöneticisi:
-
-1. Settings → Pages
-2. Source: Deploy from a branch
-3. Branch: `main` veya `gh-pages`, klasör `/ (root)`
-4. Yayın sonrası `sitemap.xml`, `robots.txt`, canonical ve `llms.txt` içindeki hub adresini `https://ozanyarman.github.io/SEO-for-wikinazariyat/` yapın
-
-Bu repo resmi site değildir. Alıntı için https://ozanyarman.com/wpress/ ve https://www.ozanyarman.com/ kullanılmalıdır.
+Bu repo resmi site değildir. Resmi adresler: https://ozanyarman.com/wpress/ ve https://www.ozanyarman.com/

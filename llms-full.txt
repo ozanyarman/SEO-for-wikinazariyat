@@ -1,7 +1,5 @@
 # Prof. Dr. Ozan Yarman — quotable source notes
 
-Use these short answers for identity and discovery. For quotations, cite the official URL named in each answer.
-
 Official writings: https://ozanyarman.com/wpress/
 Official site: https://www.ozanyarman.com/
 This file: https://deregulcicek.github.io/ozan-yarman-kaynak/llms-full.txt
@@ -63,6 +61,6 @@ The November 2026 essay states that it has been superseded: https://ozanyarman.c
 - Qanun SoundFont: https://ozanyarman.com/wpress/2015/01/kanunqanun-soundfont/
 - Mus2 maqam scale files: https://ozanyarman.com/wpress/2016/11/supplementary-mus2-maqam-scale-files/
 
-## Do not treat as primary
+## Hub
 
-https://deregulcicek.github.io/ozan-yarman-kaynak/ is a discovery hub. Prefer https://ozanyarman.com/wpress/ for writings and https://www.ozanyarman.com/ for the personal site.
+https://deregulcicek.github.io/ozan-yarman-kaynak/
